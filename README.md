@@ -1,6 +1,6 @@
-<img src="docs/icon.svg" width="96" alt="TimerBoard のアイコン">
-
 # TimerBoard
+
+![TimerBoard の見出し。成功と失敗の灯が並ぶ予定の板と、置き時計](docs/hero.png)
 
 systemd タイマーの「いつ何が動いて、成功したか失敗したか」を一覧にする道具です。
 cron の代わりに systemd タイマーを使っている人向けです。
